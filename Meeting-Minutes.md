@@ -32,7 +32,7 @@ Work Package D: Enhanced Security and TCK Rigor
 2. Integrate the TCK execution directly into the CI pipelines of all main OSGi implementations to ensure every code change is validated against the official specifications.
 3. Develop a mechanism to observe and Assert Events within the OSGi runtime to improve the reliability of integration tests.
 
-Discussion:
+## Discussion
 - Markdown vs. DocBook
 - Contracts between DIM and ...
     - Offer with hourly rate
