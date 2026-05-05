@@ -1,0 +1,87 @@
+# Meeting 2026.04.28
+## Participants
+* Aurelien Pisu
+* Stefan Bischof
+* Jürgen Albert
+* Christoph Rüger
+* Peter Kirschner
+* Tim Ward
+* Guido Grune
+
+## General Workpackages
+
+Work Package A: Enhancing Developer Tooling and Experience
+1. SBOMs, Licence Check & vulnerability scanning for OSGi Applications.
+2. Maven 4 and Gradle 9 Compatibility
+
+Work Package B: Core Specification Modernization and Compatibility
+
+1. Complete the javax -> Jakarta Migration across relevant OSGi specifications and corresponding TCKs to ensure alignment with the latest Java EE/Jakarta EE standards.
+2. Update OSGi specifications and compatible implementations to fully integrate and leverage modern Java Language Features introduced since Java 1.8 (e.g. Serviceloader mechanism).
+
+Work Package C: Build Pipeline and CI Modernization
+
+1. Migrate core OSGi build processes to the more widely adopted Maven tool to standardize configuration and simplify external contributions.
+2. Upgrade all testing dependencies from older versions (e.g., JUnit 3) to JUnit 5 or 6 and other modern frameworks (e.g., Mockito, AssertJ, OSGi Tests).
+3. Migrate existing documentation from the complex DocBook format to the more maintainable Markdown.
+4. Reorganize the Git Repositories for better clarity and discoverability to lower the barrier to entry for new contributors.
+
+Work Package D: Enhanced Security and TCK Rigor
+
+1. Expand and refine the Technology Compatibility Kits (TCKs) for various specifications (including SOAP and WebSocket) to ensure rigorous compliance across all implementations.
+2. Integrate the TCK execution directly into the CI pipelines of all main OSGi implementations to ensure every code change is validated against the official specifications.
+3. Develop a mechanism to observe and Assert Events within the OSGi runtime to improve the reliability of integration tests.
+
+Discussion:
+- Markdown vs. DocBook
+- Contracts between DIM and ...
+    - Offer with hourly rate
+    - Kimai for time booking (?) verify access for external users
+
+- Repository for organisation of the process
+    - public visible
+    - setup - Jürgen and Stefan (until next meeting)
+- prepare tasks 
+    - to avoid conflicts
+    - reorder/organize the work packages
+- Meeting
+    - starting on weekly basis
+
+- Next week topics:
+    - everybody prepare list of task
+
+# Meeting 2026.05.05
+## Participants
+* Aurelien Pisu
+* James Hunt
+* Stefan Bischof
+* Jürgen Albert
+* Thomas Calmant
+* Christoph Rüger
+* Peter Kirschner
+* Tim Ward
+* Guido Grune
+
+## Notes
+* Everyone is to create issues with the enhancements and ideas as sub issues under the workpackages subissues
+* Ideas will be discussed and prioritized from meeting to meeting 
+* Jürgen will give all participants write priviliges
+* James asks what Java language level we will aim for
+  * Tim points out that equinox has a strong requirement to stay 1.8 compatible
+* Stefan wants to start ASAP with the split and Maven migration of the osgi repo
+* Christoph has thoughts on the SBOM stuff and will create an issue
+  * James injects, that they want to create SBOM using their runtime
+  * James will add his usecases to the issue of Christoph, so we can figure out the best solution
+* Stefan asks about JUnit 6
+  * We can get contact to the main JUnit Maintainer, to help getting a stable API
+* Peter asks about the different build tools and scopes
+  * Stefan clarifies, that we currently only talk about the OSGi Specification project and the OSGi Technology projects
+    * His goal is, that everything can build on Windows, Linux and MacOS on the console, without any IDE specifics
+  * Peter: Maven 4 or latest Maven 3? Stefan: yes
+    * Goal is maven 4, but should run on 3 until 4 is released
+* Maven 4 migration of the bnd maven plugin is one of the stated goals. Tim and Stefan point out, that the maven 4 release date is still unclear
+
+
+
+
+
