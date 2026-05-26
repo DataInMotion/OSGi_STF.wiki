@@ -10,6 +10,8 @@
 ## Notes
 * Kimai Accounts for Thomas and Aurelien are still missing
 * Thomas and Aurelian will assign their Ticket and put in some estimation if not already missing.
+* Peter Kirschner suggested supporting PGP verification next to the checksum verification. Will be tracked in a separate issue, after Peter is back from his holiday.
+* James started on the specification of the ServiceLoader alternative for SPI fly and will create an issue in the OSGi Technology Project for that.
 
 # Meeting 2026.05.19
 ## Participants
