@@ -1,3 +1,16 @@
+# Meeting 2026.05.26
+## Participants
+* Aurelien Pisu
+* James Hunt
+* Jürgen Albert
+* Christoph Rüger
+* Guido Grune
+* Thomas Calmant
+
+## Notes
+* Kimai Accounts for Thomas and Aurelien are still missing
+* Thomas and Aurelian will assign their Ticket and put in some estimation if not already missing.
+
 # Meeting 2026.05.19
 ## Participants
 * Aurelien Pisu
@@ -17,8 +30,7 @@
   * how it relates to the workpackages
   * a rough estimate in days
 * Jürgen wants to postpone the SBOM topic until Mark is back
-* Maven and gradle update will be investigated (tickets are created
-* 
+* Maven and gradle update will be investigated (tickets are created)
 
 # Meeting 2026.05.05
 ## Participants
