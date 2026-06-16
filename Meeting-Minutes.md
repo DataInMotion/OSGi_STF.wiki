@@ -1,3 +1,24 @@
+# Meeting 2026.06.16
+## Participants
+* Aurelien Pisu
+* James Hunt
+* Jürgen Albert
+* Christoph Rüger
+* Guido Grune
+* Mark Hoffmann
+
+## Notes
+* Christoph: First steps on the trusted checksum implementatin, first Draft done. Testcases and Documentation missing.
+* Peter: Analysing and identifying Gradle 8 internal dependencies. Still WIP. Will Create a Draft PR with it. Mark will do the review.
+* James: ServiceLoader and Security Manager issues are addressed via and RFP. 
+* Tim: Implemented Injectable WaitForService, to run tests reliably and faster. Merged in osgi test. Other issue, bnd logging for resolve. Didn't make the 7.3 release cut.
+  * TypedEvent Spec would be the a great start and there is a real need for it. Maybe Tim can take over some work from Stefan.
+  * Mark expresses the same wish for the Jakarta Rest TCK
+* Mark: Done some general update on OSGi JakartaRS Impl. Extracted the Client to a separate bundle. 
+* Mark: Wants to start with the SBOM generation and takes the ticket over from Christoph. 
+  * James points out his need for the SBOM from the Runtime. Mark agrees.
+* Jürgen: Started work on IP Dash bnd integration
+
 # Meeting 2026.05.26
 ## Participants
 * Aurelien Pisu
