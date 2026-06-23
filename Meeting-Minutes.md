@@ -1,3 +1,21 @@
+# Meeting 2026.06.23
+## Participants
+* Aurelien Pisu
+* James Hunt
+* Jürgen Albert
+* Mark Hoffmann
+* Peter Kirschner
+
+## Notes
+* Mark: Update on Gradle release for the OSGi Build. Some Credentials needed and Ticket with Eclipse Opened
+* Tim: Will start Work on a Docbook Maven Generator. Question is, where to create it.
+  * Mark/Jürgen: OSGi Technology? 
+  * Mark will create a Repo for Tim. Name suggestion: OSGi-Build-Tools
+  * Tim: More Tools might be needed in the furture.
+* Jürgen: Started work on IP Dash bnd integration.
+* Peter continues the Gradle Work. Some issues with the bnd build itself. Hopes to complete it today.
+* James: Asking about the direction of the ServiceLoader specification as there are 2 different directions, where it might lead. Will be discussed further in the Spec Meeting.
+
 # Meeting 2026.06.16
 ## Participants
 * Aurelien Pisu
