@@ -1,3 +1,24 @@
+# Meeting 2026.08.18
+## Participants
+* Jürgen Albert
+* Mark Hoffmann
+* Chrsitoph Rüger
+* Tim Ward
+* Guido Grune
+* James Hunt
+
+## Notes
+* Mark: Got the Build Process with gradle running again. Old GPG Keys from OSGi remain in place for now. Need to be switched to new Eclipse Key.
+* Mark: OSGi Jakarta Rest update to Jersey 4. Failing SSE TCK Test, leads to fix in Jersey itself, as our Tests worked around the misbehavior for Jersey.
+  * Will propose some Spec Changes for OSGi to 
+* Tim: Stefan is working on integration of new Doc Generation Tim created.
+* Christoph: BND 7.4.0 release just finished. Contains the trusted checksum, IP Dash Dependency emitting. 
+* James: Prototype of new Service Loader Implementation available. Some Discussion about, how it the current Version works.
+* Mark: Has a first Version for SBOM Generator. Currently only provides CyclonDX format. 
+  * Mark currently concentrates on Build Time SBOM Generation
+  * Next Round will start after that.
+
+
 # Meeting 2026.06.23
 ## Participants
 * Aurelien Pisu
