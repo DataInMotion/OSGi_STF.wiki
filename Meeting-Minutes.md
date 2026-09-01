@@ -1,3 +1,24 @@
+# Meeting 2026.09.01
+## Participants
+* Jürgen Albert
+* Mark Hoffmann
+* Tim Ward
+* Stefan Bischof
+
+## Notes
+* Stefan: Created 69 Repos for the modular OSGi Specs, together with workflows and checks
+  * All Workflows share the same workflow templates
+  * History also migrated
+  * General Maven Parent POM already pushed to maven central Snapshot
+  * ECA Check fails at the moment due to historic committers. Eclipse already agreed to bypass the check for the inital commits
+  * Some Points open, but most repos are done
+  * Tim: We should start releasing incrementally Spec by Spec and fix issues as we go
+* Mark: Wants to move OSGI Rest to JakartaRS 5. 
+  * Filed some PRs on the Jakarta Spec API Jars to include the OSGi Contracts. 
+  * If Jakarta will not follow the PRs and will not add the contract, we should rebundle them.
+  * Mark will update the Specs to cover the new Versions, plus the Client Whiteboard.
+* Mark: Will look into JPA next
+
 # Meeting 2026.08.18
 ## Participants
 * Jürgen Albert
