@@ -1,3 +1,21 @@
+# Meeting 2026.09.08
+## Participants
+* Jürgen Albert
+* Guido Grune
+* Tim Ward
+* Stefan Bischof
+* Christoph Rüger
+* Peter Kirschner
+
+## Notes
+* James asks, where the second implementation for the ServiceLoader comes from
+  * Stefan: Mark found some Bugs in the Aicas Implementation, so they explored multiple other Options. The different Options should be discussed in the next Specification Call.
+  * James has some concerns. Stefan suggests to wait until Mark is back.
+* Stefan shows the progress on the Spec separation in different repositories and asks for feedback and a review especially on the baseline report and the reported changes.
+* James asks about the process to start the RFP for the ServiceLoader issue. Stefan asks to wait again for Mark.
+
+  
+
 # Meeting 2026.09.01
 ## Participants
 * Jürgen Albert
