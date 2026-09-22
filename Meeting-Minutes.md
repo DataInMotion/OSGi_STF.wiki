@@ -1,3 +1,20 @@
+# Meeting 2026.09.22
+## Participants
+* Jürgen Albert
+* Guido Grune
+* Tim Ward
+* James Hunt
+* Stefan Bischof
+* Christoph Rüger
+* Peter Kirschner
+
+## Notes
+* Stefan: OSGi Repo split already done. Changes require approval of Eclipse Foundation, as history committers have no ECA.
+* James askes after the the Meeting around the ServiceLoader. Meeting was last Wednesday, but he did not get an invite.
+* Tim: Typed Event Spec. What needs to be done, so the new Spec can be released. Stefan points to his initial statement. Should be doable after the Eclipse Approval.
+* James: Still looking for Input for the Security Manager Replacement. Stefan points to the Hook, already in discussion for the ServiceLoader. James has concerns.
+* Jürgen: Congrats, that he made it past BJ. BJ gave good Input and Peter is happy about it, even though it took some times and rounds. 
+
 # Meeting 2026.09.08
 ## Participants
 * Jürgen Albert
