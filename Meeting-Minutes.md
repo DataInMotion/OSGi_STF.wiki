@@ -1,3 +1,18 @@
+# Meeting 2026.09.29
+## Participants
+* Jürgen Albert
+* Guido Grune
+* Tim Ward
+* James Hunt
+* Stefan Bischof
+
+## Notes
+* Some Billing Topics
+* Aicas (Kun Feng) collects the new requirements
+* Tim and Stefan have close to half of the new OSGi Repos reviewed.
+  * Typed Event close to Release
+  * Release Train: Parent Pom, OSGi-Test, Core and the then Typed Event
+
 # Meeting 2026.09.22
 ## Participants
 * Jürgen Albert
