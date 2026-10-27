@@ -1,3 +1,31 @@
+# Meeting 2026.10.27
+## Participants
+* Jürgen Albert
+* Guido Grune
+* Tim Ward
+* James Hunt
+* Stefan Bischof
+* Peter Kirschner
+* Christoph Rüger
+
+## Notes
+* Stefan: Migration is mostly done. The only thing missing is the OSGI CMPN for the Jar and Spec. Link integrity needs to be checked afterwards.
+  * Release cascade can start soon: Start with workflow release, then Parent POM and then Typed Event.
+  * Tim: RC for Typed Event in the next few days.
+  * James: Asks Tim if he saw the PR for the Aries implementation
+  * Discussion between Tim and Stefan about the Release and what needs to happen when.
+  * 2 More Steps to go: 
+     1. Felix does not pass the Framework TCK. 
+     2. Bug in the Filter implementation.
+* Budgedwise, we reached half way point
+* James asks for feedback on the Serviceloader implementation
+  * Peter: tested it already and it was working
+  * Stefan wants to look at it after the he is done
+  * Christoph asks for an example to, so he knows how to test it.
+
+
+
+
 # Meeting 2026.09.29
 ## Participants
 * Jürgen Albert
