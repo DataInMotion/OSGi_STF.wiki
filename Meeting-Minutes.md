@@ -5,6 +5,20 @@
 * Tim Ward
 * James Hunt
 * Stefan Bischof
+
+## Notes
+* Stefan: Close to release and only minor changes. Some more issues have been identified in various projects and will be addressed.
+* Christoph Läubrich asked for funding for improvement on the resolver. We have granted 5 Days for his work.
+* Mark started taking care of the Feature Launcher now.
+
+
+# Meeting 2026.10.27
+## Participants
+* Jürgen Albert
+* Guido Grune
+* Tim Ward
+* James Hunt
+* Stefan Bischof
 * Peter Kirschner
 * Christoph Rüger
 
