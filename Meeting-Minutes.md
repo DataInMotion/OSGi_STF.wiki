@@ -1,4 +1,4 @@
-# Meeting 2026.10.27
+# Meeting 2026.12.01
 ## Participants
 * Jürgen Albert
 * Tim Ward
@@ -13,7 +13,7 @@
 * James: asks for feedback for the ServiceLoader implementation and wants to start on the 
 
 
-# Meeting 2026.10.27
+# Meeting 2026.11.24
 ## Participants
 * Jürgen Albert
 * Guido Grune
