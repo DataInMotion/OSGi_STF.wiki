@@ -1,6 +1,21 @@
 # Meeting 2026.10.27
 ## Participants
 * Jürgen Albert
+* Tim Ward
+* Peter Kirschner
+* Christoph Rüger
+* James Hunt
+
+## Notes
+* Tim: First round of Releases is done
+* Peter Kirschner: VSCode Plugin for bndtools available now!
+* Peter will take a look the maven4, gradle10 and bnd-resolver-maven-plugin issue
+* James: asks for feedback for the ServiceLoader implementation and wants to start on the 
+
+
+# Meeting 2026.10.27
+## Participants
+* Jürgen Albert
 * Guido Grune
 * Tim Ward
 * James Hunt
