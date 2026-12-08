@@ -1,3 +1,14 @@
+# Meeting 2026.12.08
+## Participants
+* Jürgen Albert
+* Tim Ward
+* Peter Kirschner
+* James Hunt
+
+## Notes
+* General Discussion about moving the bndtools project to Eclipse. Jürgen will kick of the discussion with the Eclipse Foundation.
+
+
 # Meeting 2026.12.01
 ## Participants
 * Jürgen Albert
